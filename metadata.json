@@ -1,0 +1,6 @@
+{
+  "name": "AI Text to Audio Studio",
+  "description": "Bengali-first AI Text to Audio Studio for natural speech synthesis, MP3 export, synchronized SRT subtitles, voice studio, and audio history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

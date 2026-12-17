@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AI Text to Audio Studio</string>
+    <string name="nav_studio">স্টুডিও</string>
+    <string name="nav_history">ইতিহাস</string>
+    <string name="nav_custom_voice">কাস্টম ভয়েস</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="demo_mode_notice">AI ভয়েস জেনারেশনের জন্য Firebase সক্রিয় করা প্রয়োজন — বর্তমানে নমুনা/প্লেসহোল্ডার মোডে চলছে।</string>
+    <string name="cd_hero_banner">স্টুডিও সাউন্ডওয়েভ ব্যানার</string>
+    <string name="cd_play_audio">অডিও চালান</string>
+    <string name="cd_pause_audio">অডিও বিরতি</string>
+    <string name="cd_stop_audio">অডিও থামান</string>
+    <string name="cd_download_mp3">MP3 ডাউনলোড করুন</string>
+    <string name="cd_generate_srt">SRT সাবটাইটেল তৈরি করুন</string>
+    <string name="cd_record_mic">মাইক্রোফোনে ভয়েস রেকর্ড করুন</string>
+    <string name="cd_delete_item">ইতিহাস মুছে ফেলুন</string>
+</resources>
